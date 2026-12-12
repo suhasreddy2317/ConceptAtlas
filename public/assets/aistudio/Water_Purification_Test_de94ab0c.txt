@@ -1,0 +1,53 @@
+# WATER PURIFICATION SYSTEM
+
+## Entities and Basic Facts
+
+Water Purification System is_a Water Treatment System.
+Water Filter is_a Water Treatment Component.
+Sediment Filter is_a Water Filter.
+Carbon Filter is_a Water Filter.
+UV Lamp is_a Water Treatment Component.
+Storage Tank is_a Water Treatment Component.
+
+Water Purification System consists_of Sediment Filter, Carbon Filter, UV Lamp, and Storage Tank.
+Sediment Filter removes suspended particles from water.
+Carbon Filter removes chlorine from water.
+UV Lamp disinfects water.
+Storage Tank stores purified water.
+
+## Relationships
+
+Water Filter requires regular maintenance.
+UV Lamp requires electrical power.
+Water Purification System requires a water supply.
+Sediment Filter is_part_of Water Purification System.
+Carbon Filter is_part_of Water Purification System.
+UV Lamp is_part_of Water Purification System.
+Storage Tank is_part_of Water Purification System.
+
+## Attributes
+
+Water Purification System — Purpose: Treatment of drinking water.
+Sediment Filter — Function: Removal of suspended particles.
+Carbon Filter — Function: Removal of chlorine.
+UV Lamp — Function: Disinfection.
+Storage Tank — Function: Storage of purified water.
+
+## Production Rules
+
+IF water supply is available AND Sediment Filter is connected THEN water enters the filtration stage.
+
+IF water enters the filtration stage AND Carbon Filter is connected THEN water undergoes carbon filtration.
+
+IF water undergoes carbon filtration AND UV Lamp has electrical power THEN water is disinfected.
+
+IF water is disinfected AND Storage Tank is connected THEN purified water is stored.
+
+IF Water Filter requires regular maintenance AND maintenance is overdue THEN filter maintenance is required.
+
+## Additional Facts for Question Testing
+
+Water Purification System contains multiple treatment components.
+Sediment Filter and Carbon Filter are filtration components.
+UV Lamp is used after filtration.
+Storage Tank receives water after disinfection.

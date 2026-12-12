@@ -1,0 +1,6 @@
+{
+  "name": "AxiomGraph",
+  "description": "Symbolic AI Document Question Answering System using a Semantic Knowledge Graph, Forward-Chaining Production Rules, Graph Search, and 3D Constellation Visualization without NLP or RAG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
